@@ -1,0 +1,37 @@
+# Bluetooth Device Actions
+
+A Windhawk mod for Windows 11 that adds direct Bluetooth device actions to Quick Settings, including game controllers and other devices for which Windows normally does not expose a connect or disconnect button.
+
+## Features
+
+- Click a Bluetooth device in Quick Settings to expand its available actions.
+- Connect or disconnect paired devices without removing their pairing.
+- Pair new devices using the native Windows pairing flow.
+- Remove paired devices directly, without a confirmation prompt.
+- Right-click a device to access its available actions and device settings.
+- Expose connect and disconnect actions for supported non-audio Bluetooth devices in Windows Settings.
+- Native XAML controls, system-localized labels and matching menu icons.
+
+## Installation
+
+1. Install [Windhawk](https://windhawk.net/).
+2. Open Windhawk and select **Create a New Mod**.
+3. Replace the editor contents with [bluetooth-device-connect-disconnect.wh.cpp](bluetooth-device-connect-disconnect.wh.cpp) from this repository.
+4. Compile and enable the mod.
+
+If updating an existing local installation, replace its source instead of creating a second copy.
+
+## Compatibility
+
+- Windows 11 x64, tested on build 26300 with Windhawk 1.7.3.
+- This version checks the identities of specific Windows system modules before using private interfaces. Other Windows builds, including cumulative updates with changed modules, may not support all features.
+- Bluetooth Classic and Bluetooth Low Energy use different connection mechanisms. Some device profiles do not support host-initiated connections; success depends on the device and its driver.
+- Remove immediately removes the pairing. You will need to pair the device again before using it.
+
+## Issues
+
+When reporting a problem, include your Windows build, Windhawk version, Bluetooth device model, the action you attempted, and relevant Windhawk debug logs. Do not include personal device identifiers unless needed.
+
+## Version
+
+1.0.0 - initial public release.
