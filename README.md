@@ -28,7 +28,7 @@ If you installed an earlier local version under the old ID, disable or remove it
 ## Compatibility
 
 - Windows 11 x64, tested on build 26300 with Windhawk 1.7.3.
-- Private Windows interfaces are resolved from symbols and validated at runtime. Other Windows builds may work if the required symbols and layouts are recognized. LE disconnect is enabled only on the verified bthport.sys fixed-file version (10.0.26100.10068).
+- Private Windows interfaces are resolved from symbols and validated at runtime. Other Windows builds may work if the required symbols and layouts are recognized. LE disconnect uses a private Bluetooth driver request and is enabled when the installed bthport.sys matches a recognized request layout. Driver implementations from Windows builds 22000, 22621, 26100 and 28000 were checked offline; other versions may also work. Unknown layouts are rejected.
 - Bluetooth Classic and Bluetooth Low Energy use different connection mechanisms. Some device profiles do not support host-initiated connections; success depends on the device and its driver.
 - Remove immediately removes the pairing. You will need to pair the device again before using it.
 
