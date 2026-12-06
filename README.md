@@ -2,6 +2,10 @@
 
 A Windhawk mod for Windows 11 that adds direct Bluetooth device actions to Quick Settings, including game controllers and other devices for which Windows normally does not expose a connect or disconnect button.
 
+![Expanded Bluetooth device actions and context menu (English-translated preview)](assets/bluetooth-device-actions-preview.webp)
+
+_English-language preview adapted from a screenshot._
+
 ## Features
 
 - Click a Bluetooth device in Quick Settings to expand its available actions.
