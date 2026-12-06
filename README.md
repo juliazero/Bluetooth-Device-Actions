@@ -20,15 +20,15 @@ _English-language preview adapted from a screenshot._
 
 1. Install [Windhawk](https://windhawk.net/).
 2. Open Windhawk and select **Create a New Mod**.
-3. Replace the editor contents with [bluetooth-device-connect-disconnect.wh.cpp](bluetooth-device-connect-disconnect.wh.cpp) from this repository.
+3. Replace the editor contents with [bluetooth-device-actions.wh.cpp](bluetooth-device-actions.wh.cpp) from this repository.
 4. Compile and enable the mod.
 
-If updating an existing local installation, replace its source instead of creating a second copy.
+If you installed an earlier local version under the old ID, disable or remove it before installing this mod. Do not enable both copies.
 
 ## Compatibility
 
 - Windows 11 x64, tested on build 26300 with Windhawk 1.7.3.
-- This version checks the identities of specific Windows system modules before using private interfaces. Other Windows builds, including cumulative updates with changed modules, may not support all features.
+- Private Windows interfaces are resolved from symbols and validated at runtime. Other Windows builds may work if the required symbols and layouts are recognized. LE disconnect is enabled only on the verified bthport.sys fixed-file version (10.0.26100.10068).
 - Bluetooth Classic and Bluetooth Low Energy use different connection mechanisms. Some device profiles do not support host-initiated connections; success depends on the device and its driver.
 - Remove immediately removes the pairing. You will need to pair the device again before using it.
 
