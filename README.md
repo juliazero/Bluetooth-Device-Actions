@@ -15,6 +15,7 @@ _English-language preview adapted from a screenshot._
 - Right-click a device to access its available actions and device settings.
 - Expose connect and disconnect actions for supported non-audio Bluetooth devices in Windows Settings.
 - Native XAML controls, system-localized labels and matching menu icons.
+- Localized connection, disconnection and removal progress in Quick Settings.
 
 ## Installation
 
