@@ -9,11 +9,11 @@ _English-language preview adapted from a screenshot._
 ## Features
 
 - Click a Bluetooth device in Quick Settings to expand its available actions.
-- Connect or disconnect paired devices without removing their pairing.
+- Connect devices that support native Windows connection actions; disconnect connected devices without removing their pairing.
 - Pair new devices using the native Windows pairing flow.
 - Remove paired devices directly, without a confirmation prompt.
 - Right-click a device to access its available actions and device settings.
-- Expose connect and disconnect actions for supported non-audio Bluetooth devices in Windows Settings.
+- Expose disconnect actions for connected paired non-audio Bluetooth devices in Windows Settings, while preserving native connection actions.
 - Native XAML controls, system-localized labels and matching menu icons.
 - Localized connection, disconnection and removal progress in Quick Settings.
 
@@ -30,7 +30,7 @@ If you installed an earlier local version under the old ID, disable or remove it
 
 - Windows 11 x64, tested on build 26300 with Windhawk 1.7.3.
 - Private Windows interfaces are resolved from symbols and validated at runtime. Other Windows builds may work if the required symbols and layouts are recognized. LE disconnect uses a private Bluetooth driver request and is enabled when the installed bthport.sys matches a recognized request layout. Driver implementations from Windows builds 22000, 22621, 26100 and 28000 were checked offline; other versions may also work. Unknown layouts are rejected.
-- Bluetooth Classic and Bluetooth Low Energy use different connection mechanisms. Some device profiles do not support host-initiated connections; success depends on the device and its driver.
+- Devices without a native connection action, such as many game controllers, initiate connections themselves. The mod does not attempt synthetic SDP or GATT connections. Bluetooth Classic and Bluetooth Low Energy use different disconnect mechanisms; success depends on the device and its driver.
 - Remove immediately removes the pairing. You will need to pair the device again before using it.
 
 ## Issues
